@@ -1,0 +1,23 @@
+{
+    "name": "sergiu920/shopixphp",
+    "description": "product catalog",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "App\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Serghei Muntean",
+            "email": "sergiu1607@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
